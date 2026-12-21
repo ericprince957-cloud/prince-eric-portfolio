@@ -1,3 +1,6 @@
+import ThemeToggle from './theme-toggle';
+import MotionEffects from './motion-effects';
+
 const projects = [
   { number: '01', name: 'Vector Control', type: 'Business operations platform', description: 'An internal business management system built to bring projects, clients, staff, commissions and operational activity into one workspace.', stack: 'Next.js · Supabase · Vercel', status: 'In active development', href: 'https://control.vectorcodes.com.ng' },
   { number: '02', name: 'TESTIFY ONE', type: 'Digital verification & trust platform', description: 'A Nigeria-first verification platform for people, businesses and assets, with private evidence submission, review workflows and shareable digital verification records.', stack: 'Next.js · Supabase · Vercel', status: 'Live beta · Rebrand underway', href: 'https://trust.vectorcodes.com.ng' },
@@ -13,9 +16,10 @@ const capabilities = ['Frontend development', 'Next.js & React', 'TypeScript', '
 export default function Home() {
   return (
     <main>
+      <MotionEffects />
       <header className="site-header">
         <a className="wordmark" href="#top" aria-label="Prince Eric home">PE<span>.</span></a>
-        <nav aria-label="Main navigation"><a href="#about">About</a><a href="#work">Selected work</a><a href="#journey">Journey</a><a href="#contact" className="nav-contact">Let&apos;s talk <span>↗</span></a></nav>
+        <nav aria-label="Main navigation"><a href="#about">About</a><a href="#work">Selected work</a><a href="#journey">Journey</a><a href="#contact" className="nav-contact">Let&apos;s talk <span>↗</span></a><ThemeToggle /></nav>
       </header>
 
       <section className="hero section-wrap" id="top">
